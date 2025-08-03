@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Sequence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-title">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="mr-2">
+                    <path d="M9 11.5H16M9 15.5H16M19 21.5H5C3.89543 21.5 3 20.6046 3 19.5V4.5C3 3.39543 3.89543 2.5 5 2.5H12.5L21 11V19.5C21 20.6046 20.1046 21.5 19 21.5Z" stroke="#3182ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Work Sequence
+            </div>
+            <div class="header-subtitle">Organize your tasks with ease and elegance</div>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="newTaskInput" placeholder="Add a new task...">
+            <button id="addTaskButton">+</button>
+        </div>
+
+        <div class="filter-buttons">
+            <button id="allTasksBtn" class="active">All <span id="allCount" class="task-count">0</span></button>
+            <button id="activeTasksBtn">Active <span id="activeCount" class="task-count">0</span></button>
+            <button id="completedTasksBtn">Completed <span id="completedCount" class="task-count">0</span></button>
+        </div>
+
+        <ul class="task-list" id="taskList">
+            <!-- Tasks will be dynamically added here -->
+        </ul>
+
+        <div id="noTasksMessage" class="no-tasks">
+            No tasks yet <br> Add a task above to get started
+        </div>
+
+        <div class="footer-text">
+            Drag tasks to reorder · Click to edit · Filter to save
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
